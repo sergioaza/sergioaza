@@ -48,15 +48,15 @@ Soy desarrollador Full Stack de Bogotá, estudiando Ingeniería de Sistemas en l
 
 ## Proyectos
 
-### 🚀 AlertaInf — Startup propia
+### -AlertaInf — Startup propia
 Empresa de tecnología en construcción. Next.js + TypeScript + FastAPI + Docker.
 
-### 💸 FinZen — Gestión financiera personal
+### -FinZen — Gestión financiera personal
 App full-stack para control de finanzas personales. React + Vite + FastAPI + PostgreSQL.
 [![Ver en vivo](https://img.shields.io/badge/Ver_en_vivo-667eea?style=flat-square)](https://finzen-six.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/sergioaza/FINZEN)
 
-### 📍 MY WAY — App Android de rutas
+### -MY WAY — App Android de rutas
 Rutas inteligentes con clima en tiempo real e IA. Kotlin + Firebase + Google Places API.
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Tiaguitoo09/MyWay)
 
