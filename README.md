@@ -4,7 +4,7 @@
 
 ### Desarrollador Full Stack · IA & Automatización · Emprendedor
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portafolio-667eea?style=for-the-badge&logoColor=white)](https://portafolio-ashy-nine-45.vercel.app)
+[![Portfolio](https://img.shields.io/badge/🌐_Portafolio-667eea?style=for-the-badge&logoColor=white)](https://portfolio-ashy-nine-45.vercel.app)
 [![Email](https://img.shields.io/badge/Gmail-sergioaza2525%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergioaza2525@gmail.com)
 
 </div>
