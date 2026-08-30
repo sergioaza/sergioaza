@@ -113,7 +113,6 @@ y distancia, con caché para reducir el consumo de las APIs de Google.
 
 - 🎓 Ingeniería de Sistemas · Universidad Jorge Tadeo Lozano · **8vo semestre**
 - 🏢 Construyendo producto en **Magnor**
-- 📚 Arquitectura de software, transformación digital y despliegue en la nube
 - ⚡ Agentes de IA y automatización con LLMs
 
 ---
