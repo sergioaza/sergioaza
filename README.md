@@ -2,7 +2,7 @@
 
 # Sergio Daniel Aza Ocampo
 
-### Desarrollador Full Stack · IA & Automatización · Cofundador de Magnor
+### Desarrollador Full Stack · IA & Automatización
 
 [![Portafolio](https://img.shields.io/badge/🌐_Portafolio-667eea?style=for-the-badge&logoColor=white)](https://portfolio-ashy-nine-45.vercel.app)
 [![Magnor](https://img.shields.io/badge/🏢_magnor.tech-22d3ee?style=for-the-badge&logoColor=white)](https://magnor.tech)
@@ -14,7 +14,7 @@
 
 Soy desarrollador Full Stack de Bogotá, estudiando Ingeniería de Sistemas en la Universidad Jorge Tadeo Lozano (8vo semestre). Trabajo con Python, TypeScript, React, FastAPI, PostgreSQL y Docker — desde el modelo de datos hasta el despliegue.
 
-Cofundé **Magnor**, donde construyo producto propio y para clientes: una app de emergencias **publicada en Google Play y App Store**, una plataforma SaaS de atención automatizada con IA, y las plataformas web de la empresa. Casi todo ese código es privado, así que lo que mejor me describe está en el portafolio, no en esta lista de repositorios.
+Trabajo en **Magnor**, donde construyo producto propio y para clientes: una app de emergencias **publicada en Google Play y App Store**, una plataforma SaaS de atención automatizada con IA, y las plataformas web de la empresa. Casi todo ese código es privado, así que lo que mejor me describe está en el portafolio, no en esta lista de repositorios.
 
 ---
 
