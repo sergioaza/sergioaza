@@ -14,7 +14,7 @@
 
 Soy desarrollador Full Stack de Bogotá, estudiando Ingeniería de Sistemas en la Universidad Jorge Tadeo Lozano (8vo semestre). Trabajo con Python, TypeScript, React, FastAPI, PostgreSQL y Docker — desde el modelo de datos hasta el despliegue.
 
-Trabajo en **Magnor**, donde construyo producto propio y para clientes: una app de emergencias **publicada en Google Play y App Store**, una plataforma SaaS de atención automatizada con IA, y las plataformas web de la empresa. Casi todo ese código es privado, así que lo que mejor me describe está en el portafolio, no en esta lista de repositorios.
+Trabajé en **Magnor** hasta octubre de 2026, construyendo producto propio y para clientes: una app de emergencias **publicada en Google Play y App Store**, una plataforma SaaS de atención automatizada con IA, y las plataformas web de la empresa. Casi todo ese código es privado, así que lo que mejor me describe está en el portafolio, no en esta lista de repositorios.
 
 ---
 
@@ -112,7 +112,7 @@ y distancia, con caché para reducir el consumo de las APIs de Google.
 ## Actualmente
 
 - 🎓 Ingeniería de Sistemas · Universidad Jorge Tadeo Lozano · **8vo semestre**
-- 🏢 Construyendo producto en **Magnor**
+- 🏢 Construí producto en **Magnor** hasta octubre de 2026
 - ⚡ Agentes de IA y automatización con LLMs
 
 ---
